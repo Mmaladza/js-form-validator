@@ -1,0 +1,11 @@
+{
+  "name": "js-form-validator",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency form validation library",
+  "main": "validator.js",
+  "scripts": {
+    "test": "node tests/test.js"
+  },
+  "license": "MIT"
+}
